@@ -1,0 +1,38 @@
+{
+  "name": "@logscope/logger",
+  "version": "0.1.0",
+  "description": "LogScope structured logging SDK — buffer, batch, transport, optional persistence",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node/context.d.ts",
+      "import": "./dist/node/context.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  },
+  "keywords": [
+    "logging",
+    "structured-logging",
+    "logscope"
+  ],
+  "license": "MIT"
+}
